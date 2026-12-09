@@ -1,13 +1,13 @@
 {
-  "version": "2.4.6",
+  "version": "2.5.1",
   "sources": {
     "x86_64-linux": {
-      "url": "https://opencode.ai/files/bin/2.4.6/opencode-desktop-linux-x86_64.AppImage",
-      "hash": "sha256-AlSoadgxfWDxlc8WeLtQktnm4IOdVuEoewa+RGDrNTc="
+      "url": "https://opencode.ai/files/bin/2.5.1/opencode-desktop-linux-x86_64.AppImage",
+      "hash": "sha256-0ZTNazbMRf2BZ+AAr45EYqOnzjeT47M/2A8VSdwwL8Q="
     },
     "aarch64-linux": {
-      "url": "https://opencode.ai/files/bin/2.4.6/opencode-desktop-linux-arm64.AppImage",
-      "hash": "sha256-CGlegmh/B4BkPlL+mZBaoQJQRyaevWpfX8GlK+BKtyo="
+      "url": "https://opencode.ai/files/bin/2.5.1/opencode-desktop-linux-arm64.AppImage",
+      "hash": "sha256-3UP9K56dnn13RXaMUNqs5Zqrex1+x5Ej2JLCPRAQSPg="
     }
   }
 }
